@@ -5,7 +5,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=21&duration=3400&pause=1100&color=EAEAEA&center=true&vCenter=true&width=700&lines=Ruang+kerja+AI+yang+tenang;Fasih+berbahasa+Indonesia;Jujur+mengenai+batasannya" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=21&duration=3400&pause=1100&color=EAEAEA&center=true&vCenter=true&width=700&lines=Ruang+kerja+AI+yang+tenang;Fasih+berbahasa+Indonesia;Dibangun+dengan+cermat,+dikembangkan+secara+terbuka" alt="Typing SVG" />
 
 <br>
 
@@ -18,14 +18,15 @@
   </a>
   <img src="https://img.shields.io/badge/Status-Closed%20Source-0a0a0a?style=for-the-badge&logo=lock&logoColor=white" />
   <img src="https://img.shields.io/badge/Bahasa-Indonesia-111111?style=for-the-badge&logo=googletranslate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rilis%20Publik-7%20Agustus%202026-111111?style=for-the-badge&logo=rocket&logoColor=white" />
 </p>
 
 </div>
 
 ---
 
-> [!NOTE]
-> VaeltrixAI masih dalam pengembangan aktif. Sebagian fitur dapat berubah atau tidak tersedia sementara. Kondisi layanan terkini, termasuk riwayat insiden dan status API, selalu kami tulis di halaman [Status](https://vaeltrix-ai.vercel.app/status/).
+> [!IMPORTANT]
+> Layanan Chat VaeltrixAI dan API Developer ditangguhkan sementara untuk perbaikan keamanan. Kondisi terbaru kami sampaikan di halaman [Status](https://vaeltrix-ai.vercel.app/status/) dan [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/).
 
 ## Tentang VaeltrixLabs
 
@@ -36,7 +37,7 @@ Ada satu pertanyaan yang selalu menggelitik kami sejak awal:
 Jauh dari perangkat low-end.  
 Jauh dari bandwidth terbatas.  
 Jauh dari orang yang tidak punya akses ke hardware mahal.  
-Jauh dari cara orang Indonesia menulis dan bekerja sehari-hari.
+Jauh dari cara orang Indonesia berpikir, menulis, dan bekerja sehari-hari.
 
 VaeltrixLabs lahir dari kegelisahan itu.
 
@@ -46,30 +47,47 @@ Kami percaya bahwa masa depan AI tidak boleh hanya ditentukan oleh segelintir pe
 
 Oleh karena itu, VaeltrixLabs berdiri.
 
-VaeltrixLabs membangun produk AI yang jelas, mudah diakses, dan terus disempurnakan, dalam Bahasa Indonesia.  
-VaeltrixLabs adalah tim pengembangnya, dan **VaeltrixAI** adalah produknya. Tim ini dipimpin oleh RajaCoders, pendiri sekaligus CEO.
+**Misi kami:** membangun produk AI yang jelas, mudah diakses, dan terus disempurnakan, dalam Bahasa Indonesia.  
+VaeltrixLabs adalah tim pengembangnya, dan **VaeltrixAI** adalah produknya.
 
 Kami bukan sekadar membuat chatbot.  
 Kami sedang membangun **fondasi**.
 
 ---
 
-## Mengapa Bahasa Indonesia
+## Cerita Kami
 
-Bukan karena kami anti bahasa Inggris.  
-Melainkan karena pengalaman berpikir dan bekerja terasa berbeda ketika alatnya memahami konteks lokal.
+### Dari satu pertanyaan ke rilis publik
 
-Ada cara merangkai argumen, istilah yang umum dipakai di kantor atau kampus, referensi budaya, dan gaya komunikasi yang terasa lebih natural ketika alatnya "berbicara" dalam bahasa yang sama. Dengan membuat antarmuka dan pengalaman utama dalam Bahasa Indonesia, kami ingin mengurangi gesekan kecil yang menumpuk saat pengguna harus terus menerjemahkan pikirannya.
+VaeltrixLabs bermula dari satu pertanyaan: mengapa AI yang bagus terasa begitu jauh dari cara orang Indonesia berpikir dan bekerja?
 
-Keputusan ini praktis, bukan soal nasionalisme teknis. Jika Anda ingin beralih bahasa di tengah percakapan, itu tetap dimungkinkan.
+Dari pertanyaan itu lahir **VaeltrixAI**, asisten AI berbahasa Indonesia yang kami rancang agar jelas, mudah diakses, dan terus disempurnakan.
 
-📖 Selengkapnya: [Mengapa kami membangun Vaeltrix dalam Bahasa Indonesia](https://vaeltrix-ai.vercel.app/blog/posts/2026-11-mengapa-bahasa-indonesia/)
+Pada **7 Agustus 2026**, VaeltrixAI dibuka untuk publik untuk pertama kalinya.  
+Sejak itu, setiap pembaruan kami kerjakan dalam rilis yang terukur dan kami catat secara terbuka.
+
+**Tiga komitmen yang kami pegang dalam membangun VaeltrixAI:**
+
+1. **Bahasa Indonesia sebagai pengalaman utama**, bukan fitur tambahan.
+2. **Keterbukaan.** Status layanan, catatan rilis, dan batasan produk kami tuliskan apa adanya.
+3. **Privasi dan keselamatan sebagai fondasi**, bukan pelengkap.
+
+### Linimasa singkat
+
+| Periode | Tonggak |
+|---------|---------|
+| **Agustus 2026** | Rilis publik pertama VaeltrixAI pada 7 Agustus 2026 |
+| **Oktober 2026** | Pencarian web real-time, penyimpanan API key dalam bentuk hash, Proyek dan Perpustakaan, kredit harian, serta Suara dan Memori |
+| **November 2026** | Halaman Jurnal, Kartu Model, dan Transparansi, Mode Agen, API Developer dengan format key baru, serta komunitas Discord |
+| **Sekarang** | Memperkuat keamanan layanan sebelum Chat dan API dibuka kembali |
+
+Rincian setiap rilis ada di bagian [Jejak Rilis](#jejak-rilis) dan [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/) publik kami.
 
 ---
 
 ## Perjalanan Kami Saat Ini
 
-Saat ini, produk utama kami adalah **VaeltrixAI** — asisten AI berbahasa Indonesia yang dirancang agar nyaman dipakai setiap hari. Bisa dibuka dari peramban di ponsel maupun komputer, tanpa perlu memasang aplikasi apa pun.
+Saat ini, produk utama kami adalah **VaeltrixAI** — asisten AI berbahasa Indonesia yang dibangun dengan teknologi terkini dan dirancang agar ringan, cepat, serta nyaman dipakai setiap hari. Bisa dibuka dari peramban di ponsel maupun komputer, tanpa perlu memasang aplikasi apa pun.
 
 **Coba langsung:** [https://vaeltrix-ai.vercel.app](https://vaeltrix-ai.vercel.app)
 
@@ -77,10 +95,11 @@ Namun itu hanyalah langkah pertama.
 
 Kami sedang berada di tahap yang jauh lebih penting:
 
-### **Memperkuat Fondasi & Membangun VaeltrixAI Agent**
+### **Memperkuat Keamanan, Menyempurnakan Mode Agen, dan Menajamkan Bahasa Indonesia**
 
-Tim VaeltrixLabs sedang memperkuat backend, keamanan, dan moderasi, meningkatkan stabilitas Web Search dan Web Fetch, merapikan API Developer, serta membangun fondasi **VaeltrixAI Agent**.  
-Pengerjaannya membutuhkan waktu dan proses ekstra, dan semua perkembangannya kami sampaikan apa adanya di halaman [Status](https://vaeltrix-ai.vercel.app/status/) dan [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/).
+Pada 25 November 2026, Chat VaeltrixAI dan API Developer kami tangguhkan sementara setelah kami menerima dan memverifikasi laporan pengguna mengenai potensi kerentanan keamanan pada situs dan backend. Berdasarkan pemeriksaan kami, data pengguna tetap aman di database kami. Waktu penyelesaian belum dapat dipastikan, dan setiap perkembangannya kami umumkan di halaman [Status](https://vaeltrix-ai.vercel.app/status/).
+
+Di saat yang sama, kami terus menyempurnakan Mode Agen, meningkatkan keandalan fitur suara dan memori, serta memperbaiki kualitas jawaban untuk konteks lokal Indonesia.
 
 Kami tidak terburu-buru.  
 Karena membangun asisten yang bisa dipercaya bukan sekadar soal fitur, melainkan soal tanggung jawab, keterbukaan, dan nilai yang ingin kami tanamkan.
@@ -90,13 +109,102 @@ dan **jujur** mengenai batasannya.
 
 ---
 
+## Kemampuan VaeltrixAI
+
+Satu percakapan, banyak cara membantu. Tidak perlu berpindah aplikasi.
+
+- **Berpikir lebih dalam** — atur tingkat ketelitian model sebelum menjawab, dari respons cepat hingga analisis menyeluruh
+- **Informasi terkini** — pencarian web real-time di sisi server, dengan sumber dari hasil pencarian asli, lalu dirangkum langsung di dalam percakapan
+- **Gambar** — deskripsikan gambar yang Anda bayangkan, lalu lihat hasilnya
+- **Kode dan file** — jalankan kode dengan pratinjau, serta buat dan sunting dokumen Word, spreadsheet Excel, presentasi PowerPoint, PDF, dan CSV
+- **Suara** — dikte pesan, atau dengarkan jawaban yang dibacakan dengan suara, bahasa, dan kecepatan pilihan Anda
+- **Memori** — Vaeltrix dapat membuat memori dari obrolan, dan Anda menentukan apakah topik sensitif boleh disimpan
+- **Proyek dan Perpustakaan** — kelompokkan pekerjaan, lalu temukan kembali media, aplikasi, dan berkas Anda
+- **Lampiran** — kirim file dan gambar langsung ke percakapan
+- **Pencarian chat dan instruksi khusus** — temukan percakapan lama dan atur cara Vaeltrix menjawab
+- **Mode Agen** — tersedia di paket gratis, infrastrukturnya masih terus kami sempurnakan
+- **Visualisasi sebaris** — dalam tahap beta
+- **Pintasan awal** — Tulis, Belajar, Kode, dan Urusan hidup untuk memulai tanpa menulis prompt dari nol
+- **Mode tamu** — coba tanpa mendaftar, dengan batas penggunaan
+
+Antarmuka di desktop menampilkan sidebar berisi chat baru, pencarian, Perpustakaan, Proyek, dan riwayat terbaru, sementara percakapan tetap menjadi fokus utama di tengah layar.
+
+---
+
+## Tulis dalam Bahasa Anda Sendiri
+
+Ragam santai, baku, maupun campuran. Vaeltrix dirancang mengikuti cara orang Indonesia menulis dan bekerja sehari-hari.
+
+> *"Ubah pesan ini menjadi surel yang sopan untuk dosen pembimbing."*
+
+> *"Jelaskan cara menghitung cicilan KPR dalam rupiah, dengan bahasa yang mudah dipahami."*
+
+> *"Susun notulen rapat tadi menjadi daftar tugas lengkap dengan tenggat waktu."*
+
+**Mengapa Bahasa Indonesia?** Bukan karena kami anti bahasa Inggris. Kami melihat AI sebagai mitra berpikir, dan ada gesekan yang nyata ketika pengguna terus-menerus harus menerjemahkan pikirannya ke bahasa lain. Keputusan ini praktis, bukan soal nasionalisme teknis. Pergantian bahasa di tengah percakapan tetap dimungkinkan, dan pengalaman bawaannya kami buat terasa natural bagi pengguna berbahasa Indonesia.
+
+Kami terbuka mengenai batasannya: istilah yang sangat spesifik dan dialek tertentu belum selalu tepat. Uraian lengkapnya ada di [Jurnal](https://vaeltrix-ai.vercel.app/blog/posts/2026-11-mengapa-bahasa-indonesia/).
+
+---
+
+## Safety & Tanggung Jawab
+
+VaeltrixAI dibangun dengan prinsip keselamatan yang ketat.
+
+Kami menerapkan pendekatan **Safety Constitutional AI**, dilengkapi dengan **UUD AI** (kerangka nilai internal kami), [Ketentuan Layanan](https://vaeltrix-ai.vercel.app/terms/), [Kebijakan Penggunaan](https://vaeltrix-ai.vercel.app/usage-policy/), serta berbagai kebijakan keselamatan lainnya. Tujuannya satu: agar VaeltrixAI dapat digunakan secara aman, bertanggung jawab, dan bermanfaat.
+
+Kami percaya bahwa kekuatan AI harus selalu diimbangi dengan tanggung jawab yang setara.
+
+### Yang Tidak Diperbolehkan
+
+Menurut Kebijakan Penggunaan, VaeltrixAI tidak boleh dipakai untuk:
+
+- melanggar hukum atau hak pihak lain, termasuk kekayaan intelektual dan privasi
+- membuat atau menyebarkan malware, penipuan, phishing, atau spam
+- menghasilkan konten yang mengeksploitasi anak, mendorong kekerasan, kebencian, atau pelecehan
+- menyamar sebagai orang lain atau menyebarkan keluaran AI sebagai fakta untuk menyesatkan
+- menembus atau mengganggu keamanan layanan, atau melakukan scraping berlebihan
+- menyalahgunakan kredit dan mode tamu, misalnya dengan banyak akun
+
+Keluaran AI juga tidak boleh dipakai untuk keputusan berisiko tinggi, seperti medis, hukum, atau keuangan, tanpa tinjauan manusia yang berkompeten. Pelanggaran dapat berakibat pembatasan, penangguhan, atau penghentian akses, serta pencabutan API key.
+
+### Penggunaan Data
+
+Kami memproses data sebatas yang diperlukan agar layanan dapat berjalan: akun, percakapan, lampiran, dan pemakaian kredit.
+
+- **Tidak dijual.** Kami tidak menjual data pribadi Anda, dan tidak menampilkan iklan di VaeltrixAI
+- **Tidak untuk melatih model.** Kami tidak menggunakan isi percakapan pribadi Anda untuk melatih model AI milik kami
+- **Suara.** Rekaman hanya diproses untuk diubah menjadi teks dan tidak disimpan secara permanen
+- **Memori.** Anda dapat melihat, mengubah, menghapus, atau menonaktifkan Memori kapan saja
+- **Hak Anda.** Sesuai UU PDP, Anda dapat meminta akses, koreksi, atau penghapusan data kapan saja
+
+Agar AI dapat menjawab, isi pesan dan lampiran dikirim ke penyedia pihak ketiga, yaitu penyedia model AI, layanan pencarian web (saat Anda aktifkan), Google (saat Anda masuk dengan Google), dan Vercel (hosting dan analitik kunjungan). Jangan mengirim data yang sangat sensitif seperti kata sandi, nomor kartu, atau data kesehatan ke dalam percakapan.
+
+VaeltrixAI ditujukan bagi pengguna berusia 13 tahun ke atas. Rincian lengkap ada di [Kebijakan Privasi](https://vaeltrix-ai.vercel.app/privacy/).
+
+### Keamanan
+
+Kami menerapkan praktik dasar yang wajar, dan menyampaikannya apa adanya:
+
+- **API key** disimpan dalam bentuk hash, hanya ditampilkan satu kali saat dibuat, terikat ke satu model, dan hanya diterima melalui header `Authorization: Bearer`
+- **Pembatasan laju** 60 permintaan per menit untuk setiap key dan 120 permintaan per menit untuk setiap alamat IP pada API publik, dengan batas ukuran body 15 MB
+- **Jejak permintaan** melalui header `X-Request-Id` dan `requestId` pada setiap kesalahan, agar masalah dapat ditelusuri tanpa membuka isi percakapan
+- **Header keamanan HTTP** pada situs dan API, serta validasi input dan kontrol akses dasar
+- **Pengujian otomatis** pada backend yang mencakup autentikasi, pembatasan laju, keamanan, dan penanganan kesalahan
+
+Kami adalah tim kecil dan tidak mengklaim sertifikasi keamanan tingkat perusahaan pada tahap ini. Yang kami janjikan adalah kejujuran tentang praktik yang kami jalankan, dan kesediaan memperbaiki masalah yang dilaporkan.
+
+**Menemukan celah keamanan?** Kirim detailnya ke [vaeltrixteam@gmail.com](mailto:vaeltrixteam@gmail.com) dengan subjek "Laporan keamanan", sertakan langkah reproduksi dan `requestId` bila tersedia, dan jangan mengakses atau mengubah data pengguna lain saat menguji. Selengkapnya di halaman [Keamanan](https://vaeltrix-ai.vercel.app/security/) dan [Transparansi](https://vaeltrix-ai.vercel.app/transparency/).
+
+---
+
 ## Apa yang Kami Yakini
 
 **1. AI harus mudah dijangkau**  
-Kecerdasan tidak boleh hanya milik mereka yang punya perangkat flagship. Karena itu VaeltrixAI gratis untuk memulai, bisa dicoba sebagai tamu tanpa mendaftar, dan dibuka langsung dari peramban.
+Kecerdasan tidak boleh hanya milik perangkat flagship. Karena itu VaeltrixAI gratis untuk memulai, bisa dicoba sebagai tamu tanpa mendaftar, dan dibuka langsung dari peramban.
 
 **2. Kejujuran itu penting**  
-AI bisa keliru meskipun terdengar meyakinkan. Aturan kejujuran bahkan kami terapkan di sisi server, termasuk untuk API publik: kegagalan pencarian web dilaporkan apa adanya, dan kami tidak memasang klaim benchmark tanpa metodologi yang bisa dijelaskan.
+AI bisa keliru meskipun terdengar meyakinkan. Kami lebih memilih menjelaskan batasan secara terbuka, daripada membuat klaim benchmark tanpa metodologi yang bisa kami pertanggungjawabkan.
 
 **3. Privasi & Safety adalah fondasi**  
 Data pengguna adalah milik pengguna. Keselamatan penggunaan adalah prioritas.
@@ -113,210 +221,63 @@ Kami lebih memilih produk yang tenang dan dapat diandalkan daripada daftar fitur
 
 VaeltrixAI adalah bukti nyata dari filosofi kami:
 
-- **Chat dengan tingkat upaya berpikir yang dapat diatur** — dari respons cepat hingga analisis menyeluruh
-- **Pencarian web otomatis** — informasi terkini dirangkum langsung di dalam percakapan, dengan sumber dari hasil pencarian asli
-- **Pembuatan gambar** — dari deskripsi teks
-- **Kode & file** — jalankan kode dengan pratinjau, serta buat dan sunting dokumen Word, spreadsheet Excel, presentasi PowerPoint, PDF, dan CSV
-- **Lampiran file dan gambar**
-- **Suara** — input suara (dikte) dan jawaban yang dibacakan
-- **Memori, Proyek, & Perpustakaan** — simpan konteks penting, kelompokkan pekerjaan, dan temukan kembali kapan saja
-- **Pencarian chat & instruksi khusus**
-- **Multi Chat** — beberapa model menjawab sekaligus
-- **Mode Agen** (dalam penyempurnaan) dan **visualisasi sebaris** (beta)
-- Masuk dengan **Google atau email**, atau coba sebagai **tamu** dengan batas pemakaian
+- Dibangun dengan **Next.js, React, TypeScript, dan Tailwind CSS**
+- Mendukung **Vue.js** untuk fleksibilitas pengembangan
+- Masuk dengan **Google atau email**, atau coba sebagai tamu
+- Database menggunakan **Firebase**
 - Dapat dibuka dari peramban di ponsel maupun komputer, tanpa memasang aplikasi
+- Dilengkapi sistem memory, attachment, project workspace, perpustakaan, dan voice
+- Dirancang dengan prinsip **Safety Constitutional AI** + **UUD AI**
+- Rilis publik pertama pada **7 Agustus 2026**
 
 > Status: **Closed Source**  
 > Kode aplikasi tidak dipublikasikan di repositori ini. Dokumentasi dan spesifikasi OpenAPI untuk pengembang tersedia secara terbuka.
 
-**Live Demo →** [https://vaeltrix-ai.vercel.app](https://vaeltrix-ai.vercel.app)
+### Mulai Gratis, dengan Kredit Harian
 
-### Paket & Kredit
+Paket gratis (Newbie) sudah mencakup fitur-fitur utama. Paket berbayar belum tersedia, dan syaratnya akan diumumkan terpisah bila dibuka.
 
-Paket gratis (**Newbie**) sudah mencakup fitur-fitur utama. Paket berbayar belum tersedia; kalau ingin dikabari saat dibuka, masuk [daftar tunggu lewat email](mailto:vaeltrixteam@gmail.com?subject=Waitlist%20paket%20berbayar%20VaeltrixAI).
-
-- **500 kredit** awal, diberikan sekali saat akun dibuat
-- **100 kredit harian**, diisi ulang setiap pukul 00.00 WIB (kredit harian dipakai lebih dulu)
+- **500 kredit** diberikan sekali saat akun dibuat
+- **100 kredit per hari**, diisi ulang setiap pukul 00.00 WIB
 - **20 pesan per 5 jam** sebagai batas penggunaan paket gratis
-- Mode tamu tersedia dengan batas pemakaian
-- Sebagian model premium dikunci untuk paket gratis
 - Kredit tidak dapat ditukar dengan uang atau dipindahtangankan
 
-<details>
-<summary><b>Tarif kredit per pesan</b></summary>
-
-<br>
-
-Biaya satu pesan dihitung dari kelas model, tingkat berpikir, dan panjang jawaban. Kredit dipotong setelah jawaban selesai.
-
-| Komponen | Biaya (kredit) |
-| --- | --- |
-| Model ringan | 4 |
-| Model standar | 8 |
-| Model berat | 12 |
-| Model deep research | 18 |
-| Tingkat berpikir (saat Thinking aktif) | Rendah +1, Sedang +2, Tinggi +4, Maks +6 |
-| Panjang jawaban | +1 per 250 karakter, maksimal +8 |
-| Batas per pesan | Minimal 1, maksimal 30 |
-| Multi Chat | 6 per model yang menjawab, ditambah panjang jawaban, maksimal 40 |
-| Pembuatan gambar | 10 per gambar |
-
-Contoh: model ringan tanpa Thinking dengan jawaban 500 karakter = 4 + 2 = **6 kredit**. Model standar, Thinking sedang, jawaban 1.000 karakter = 8 + 2 + 4 = **14 kredit**.
-
-Pemakaian API saat ini tidak memotong kredit. Bila diterapkan, ketentuan dan tanggal berlakunya diumumkan lebih dulu lewat [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/) dan Discord. Rincian lengkap di halaman [Harga](https://vaeltrix-ai.vercel.app/pricing/).
-
-</details>
+Tarif kredit lengkap ada di halaman [Harga](https://vaeltrix-ai.vercel.app/pricing/).
 
 ### Untuk Pengembang
 
-Pakai VaeltrixAI dari kode Anda sendiri lewat API publik dengan format chat completions yang umum, respons streaming SSE, dan manajemen kunci yang aman.
+API publik dengan format chat completions yang umum digunakan, respons streaming melalui SSE, dan manajemen kunci yang aman.
 
-- Endpoint: `POST /v1/chat`, autentikasi lewat header `Authorization: Bearer API_KEY`
-- **1 API key per akun**, dan tiap key terikat ke satu model pilihan Anda
-- Batas laju: **60 permintaan per menit per key** dan **120 per menit per alamat IP** (HTTP 429 disertai header `Retry-After`)
-- Ukuran body maksimal **15 MB**; gambar dikirim sebagai `image_url` base64 bila model mendukung
-- Setiap respons membawa header `X-Request-Id`, dan setiap kesalahan menyertakan `requestId` untuk penelusuran
-- Key baru berformat `sk-vx-…`, disimpan dalam bentuk hash, dan hanya ditampilkan satu kali saat dibuat
+- **Vaeltrix Coder 1.8** — untuk agentic coding dan tugas berat yang kompleks
+- **Vaeltrix Fast 1.8** — respons secepat kilat untuk penggunaan harian, tanya jawab standar, dan tugas ringan
 
 ```bash
-curl -X POST "$VAELTRIX_BASE_URL/v1/chat" \
+curl -X POST "https://api-vaeltrixai.up.railway.app/v1/chat" \
   -H "Authorization: Bearer $VAELTRIX_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"messages": [{"role": "user", "content": "Halo!"}]}'
 ```
 
-> Panggil API dari server atau skrip Anda, bukan dari kode yang berjalan di browser. Base URL terbaru dan langkah pembaruan key ada di [Dokumentasi](https://vaeltrix-ai.vercel.app/docs/).
+- **Format key:** `sk-vx-…`, hanya ditampilkan satu kali saat dibuat
+- **Batas laju:** 60 permintaan per menit untuk setiap key. Respons `429` menyertakan header `Retry-After`
+- **Model cadangan otomatis** saat terjadi gangguan, meskipun kami tidak menjamin layanan bebas gangguan
+- **Kredit:** saat ini penggunaan API tidak memotong kredit. Pemotongan dapat diterapkan di kemudian hari dengan pemberitahuan yang wajar
 
-[Dokumentasi](https://vaeltrix-ai.vercel.app/docs/) · [Mulai Cepat](https://vaeltrix-ai.vercel.app/docs/quickstart/) · [Spesifikasi OpenAPI](https://vaeltrix-ai.vercel.app/openapi.json)
+```mermaid
+flowchart LR
+    A["Klien<br/>Aplikasi web, integrasi API"] --> B["Gateway API<br/>Autentikasi dengan API key<br/>Pembatasan laju dan validasi"]
+    B --> C["Router model<br/>Pemilihan model per key<br/>Cadangan otomatis saat gangguan"]
+    C --> D["Model AI<br/>Penyedia pihak ketiga"]
+    B -.-> E["Penyimpanan<br/>Akun, key (hash)"]
+    C -.-> F["Konteks web<br/>Pencarian web"]
+```
 
----
+> [!NOTE]
+> Format key dan Base URL berubah pada 23 November 2026. Server tidak lagi menerima key berformat lama maupun Base URL lama. Setelah layanan tersedia kembali, hapus atau rotasi key lama di halaman [Buat kunci API](https://vaeltrix-ai.vercel.app/chat/api-key/), buat key baru berformat `sk-vx-`, lalu ganti seluruh Base URL lama dengan `https://api-vaeltrixai.up.railway.app`. Langkah lengkapnya ada di [Panduan migrasi](https://vaeltrix-ai.vercel.app/docs/#migrasi).
 
-## Safety & Tanggung Jawab
+[Dokumentasi](https://vaeltrix-ai.vercel.app/docs/) · [Mulai Cepat](https://vaeltrix-ai.vercel.app/docs/quickstart/) · [Spesifikasi OpenAPI](https://vaeltrix-ai.vercel.app/openapi.json) · [Status Sistem](https://vaeltrix-ai.vercel.app/status/)
 
-VaeltrixAI dibangun dengan prinsip keselamatan yang ketat.
-
-Kami menerapkan pendekatan **Safety Constitutional AI**, dilengkapi dengan **UUD AI** (kerangka nilai internal kami), [Ketentuan Layanan](https://vaeltrix-ai.vercel.app/terms/), [Kebijakan Penggunaan](https://vaeltrix-ai.vercel.app/usage-policy/), serta berbagai kebijakan keselamatan lainnya. Tujuannya satu: agar VaeltrixAI dapat digunakan secara aman, bertanggung jawab, dan bermanfaat.
-
-Kami percaya bahwa kekuatan AI harus selalu diimbangi dengan tanggung jawab yang setara.
-
-### Keamanan
-
-- **API key** disimpan dalam bentuk hash, hanya ditampilkan sekali, dan endpoint API hanya menerima autentikasi lewat `Authorization: Bearer`
-- **Pembatasan laju** per key dan per alamat IP, dengan batas tersendiri untuk pembuatan key
-- **Jejak permintaan** lewat `X-Request-Id` dan `requestId`, sehingga masalah bisa ditelusuri tanpa membuka isi percakapan
-- **Koneksi terenkripsi (HTTPS)**, header keamanan HTTP, validasi input, dan kontrol akses dasar
-- **Pengujian otomatis** di backend yang mencakup autentikasi, pembatasan laju, keamanan, dan penanganan kesalahan
-
-Kami adalah tim kecil dan tidak mengklaim sertifikasi keamanan tingkat perusahaan pada tahap ini. Yang kami janjikan adalah kejujuran tentang praktik yang kami jalankan dan kesediaan memperbaiki masalah yang dilaporkan.
-
-**Menemukan celah keamanan?** Kirim detailnya ke [vaeltrixteam@gmail.com](mailto:vaeltrixteam@gmail.com) dengan subjek "Laporan keamanan" (lihat juga [security.txt](https://vaeltrix-ai.vercel.app/.well-known/security.txt)). Mohon jangan mengakses atau mengubah data pengguna lain saat menguji.
-
-### Penggunaan Data
-
-Kami memproses data sebatas yang diperlukan agar layanan dapat berjalan, dan menjelaskan apa yang diproses, untuk tujuan apa, serta bagaimana Anda dapat mengendalikannya.
-
-- Kami **tidak menjual** data pribadi Anda dan **tidak menampilkan iklan** di VaeltrixAI
-- Kami **tidak menggunakan isi percakapan pribadi Anda** untuk melatih model AI milik kami
-- **Suara** — rekaman hanya diproses untuk diubah menjadi teks dan tidak disimpan permanen
-- **Memori** — dapat dilihat, diubah, dihapus, atau dinonaktifkan kapan saja
-- Pemrosesan mengacu pada **UU No. 27 Tahun 2022 (UU PDP)**: Anda berhak mengakses, memperbaiki, dan meminta penghapusan data, serta menarik persetujuan
-- Agar AI dapat menjawab, isi pesan dan lampiran dikirim ke penyedia model AI pihak ketiga. Jangan mengirim data yang sangat sensitif (kata sandi, nomor kartu, data kesehatan) ke dalam percakapan
-
-<details>
-<summary><b>Ringkasan Kebijakan Privasi</b></summary>
-
-<br>
-
-- **Data yang dikumpulkan:** informasi dasar akun dari login Google atau email, konten percakapan dan lampiran, saran yang Anda kirim, riwayat kredit, data teknis seperti perangkat dan catatan kesalahan, serta statistik kunjungan agregat
-- **Penyedia pihak ketiga:** penyedia model AI, layanan pencarian web (saat pencarian diaktifkan), Google (saat login dengan Google), dan Vercel (hosting dan analitik kunjungan)
-- **Penyimpanan:** selama akun aktif atau selama diperlukan, lalu dihapus atau dianonimkan kecuali hukum mewajibkan lebih lama. Data dapat diproses di server di luar Indonesia
-- **Usia:** untuk pengguna 13 tahun ke atas; di bawah 18 tahun sebaiknya dengan persetujuan orang tua atau wali
-- **Permintaan akses atau penghapusan data:** [vaeltrixteam@gmail.com](mailto:vaeltrixteam@gmail.com) atau [halaman saran](https://vaeltrix-ai.vercel.app/chat/request-update/)
-
-Dokumen lengkap: [Kebijakan Privasi](https://vaeltrix-ai.vercel.app/privacy/) · [Transparansi](https://vaeltrix-ai.vercel.app/transparency/)
-
-</details>
-
-<details>
-<summary><b>Ringkasan Kebijakan Penggunaan</b></summary>
-
-<br>
-
-VaeltrixAI dimaksudkan untuk membantu berpikir, menulis, belajar, dan membangun. Anda tidak boleh memakainya untuk:
-
-- melanggar hukum atau hak pihak lain, termasuk kekayaan intelektual dan privasi
-- membuat atau menyebarkan malware, penipuan, phishing, atau spam
-- menghasilkan konten yang mengeksploitasi anak, mendorong kekerasan, kebencian, atau pelecehan
-- menyamar sebagai orang lain atau menyebarkan keluaran AI sebagai fakta untuk menyesatkan
-- menembus atau mengganggu keamanan layanan, atau melakukan scraping berlebihan
-- menyalahgunakan kredit dan mode tamu, misalnya dengan banyak akun
-
-Jangan memakai keluaran AI untuk keputusan berisiko tinggi (medis, hukum, keuangan) tanpa tinjauan manusia yang berkompeten. Pelanggaran dapat berakibat pembatasan, penangguhan, atau penghentian akses, serta pencabutan API key.
-
-Dokumen lengkap: [Kebijakan Penggunaan](https://vaeltrix-ai.vercel.app/usage-policy/)
-
-</details>
-
-<details>
-<summary><b>Ringkasan Ketentuan Layanan</b></summary>
-
-<br>
-
-- Anda dapat masuk dengan Google atau email, atau mencoba sebagai tamu dengan batas penggunaan, dan bertanggung jawab menjaga keamanan akun
-- Anda tetap memiliki hak atas konten yang Anda kirim; Anda memberi kami lisensi terbatas untuk memprosesnya sebatas diperlukan menjalankan layanan
-- Keluaran AI dapat keliru, tidak lengkap, atau serupa dengan keluaran untuk pengguna lain, dan bukan nasihat medis, hukum, atau keuangan
-- Anda bertanggung jawab atas semua pemakaian yang memakai API key Anda
-- Layanan bergantung pada penyedia pihak ketiga (model AI, pencarian web, suara, hosting) dan disediakan "sebagaimana adanya", tanpa jaminan bebas gangguan
-- Input suara memakai mikrofon perangkat dan hanya aktif setelah Anda memberi izin di peramban
-- Ketentuan tunduk pada hukum Republik Indonesia, dan perselisihan diselesaikan lebih dulu melalui musyawarah
-
-Dokumen lengkap: [Ketentuan Layanan](https://vaeltrix-ai.vercel.app/terms/) · [Ketentuan Pengguna Individu](https://vaeltrix-ai.vercel.app/consumer-terms/) · [Syarat Penggunaan](https://vaeltrix-ai.vercel.app/terms-of-use/)
-
-</details>
-
----
-
-## Batasan yang Kami Akui
-
-Produk AI cenderung digambarkan sudah "siap digunakan" di setiap aspek. Kami memilih pendekatan yang berbeda: menjelaskan batasan secara terbuka agar ekspektasi selaras dengan kenyataan.
-
-**Yang masih terbatas**
-
-- **Ketergantungan pada penyedia model** — kami tidak membangun model dasar sendiri. Ketersediaan, latensi, dan perilaku jawaban bergantung pada penyedia pihak ketiga
-- **Kualitas bahasa Indonesia belum selalu konsisten** — terutama pada istilah sangat spesifik, dialek, atau konteks lokal yang jarang muncul
-- **Risiko kesalahan faktual** — jawaban bisa terdengar meyakinkan tetapi salah. Verifikasi informasi penting, dan aktifkan pencarian web untuk informasi terbaru
-- **Suara dan beberapa fitur lanjutan** — masih dapat mengalami ketidakstabilan
-- **Paket berbayar belum dibuka**
-
-**Yang sengaja kami tunda**
-
-- Integrasi pihak ketiga yang kompleks sebelum fondasi inti stabil
-- Klaim benchmark publik tanpa metodologi yang dapat dijelaskan secara terbuka
-- Fitur yang hanya menambah kompleksitas tanpa menyelesaikan masalah nyata pengguna
-
-**Yang sedang kami kerjakan**
-
-- Meningkatkan keandalan fitur suara dan memori
-- Memperbaiki kualitas jawaban untuk konteks lokal Indonesia
-- Memperjelas dokumentasi API dan contoh penggunaan
-- Menjaga status layanan dan changelog tetap akurat
-- Menerima dan menindaklanjuti saran pengguna secara teratur
-
-📖 Selengkapnya: [Batasan Vaeltrix saat ini](https://vaeltrix-ai.vercel.app/blog/posts/2026-11-batasan-vaeltrix/) · [Kartu Model](https://vaeltrix-ai.vercel.app/model/)
-
----
-
-## Pembaruan Terbaru
-
-| Tanggal | Kategori | Perubahan |
-| --- | --- | --- |
-| 17 Okt 2026 | Fitur | Suara, Memori, dan halaman Kemampuan |
-| 9 Okt 2026 | Situs | Halaman baru: Harga, Tentang, Dokumentasi API, Status, Keamanan, dan Changelog. Spesifikasi OpenAPI dan kontak resmi lewat email |
-| 6 Okt 2026 | Keamanan | API key baru disimpan dalam bentuk hash |
-| 4 Okt 2026 | Pencarian web | Pencarian web real-time di sisi server dengan sumber dari hasil pencarian asli. Aturan kejujuran diterapkan di server, termasuk untuk API publik |
-| 30 Sep 2026 | Perbaikan | Proses berpikir model tidak lagi bocor ke jawaban, pratinjau kode tidak lagi tampil sebagai layar hitam, penghitungan kredit dan batas laju diperbaiki, pesan kesalahan lebih akurat |
-
-Riwayat lengkap ada di [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/).
+**Live Demo →** [https://vaeltrix-ai.vercel.app](https://vaeltrix-ai.vercel.app)
 
 ---
 
@@ -325,37 +286,54 @@ Riwayat lengkap ada di [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/
 <div align="center">
 
 ### Frontend
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 
 ### Authentication
 <img src="https://img.shields.io/badge/Google%20Auth-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/Email%20Auth-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-<img src="https://img.shields.io/badge/API%20Keys-111111?style=for-the-badge&logo=keycdn&logoColor=white"/>
 
 ### Backend & Database
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 
 ### AI & Product Direction
 <img src="https://img.shields.io/badge/AI%20Orchestration-7B2FF7?style=for-the-badge&logo=ai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Model%20Routing-FF9800?style=for-the-badge&logo=electron&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streaming%20SSE-00BCD4?style=for-the-badge&logo=brain&logoColor=white"/>
 <img src="https://img.shields.io/badge/Context%20Engineering-00BCD4?style=for-the-badge&logo=brain&logoColor=white"/>
 <img src="https://img.shields.io/badge/Memory%20Systems-9C27B0?style=for-the-badge&logo=memory&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web%20Search-E91E63?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 <img src="https://img.shields.io/badge/Safety%20%26%20Alignment-4CAF50?style=for-the-badge&logo=shield&logoColor=white"/>
 
 ### Development & Infrastructure
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
 <img src="https://img.shields.io/badge/Performance-First-4CAF50?style=for-the-badge&logo=speedtest&logoColor=white"/>
 
 </div>
+
+---
+
+## Jejak Rilis
+
+Ringkasan perjalanan VaeltrixAI sejak rilis publik pertama, berdasarkan [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/) publik kami.
+
+| Tanggal | Pembaruan |
+|---------|-----------|
+| 25 Nov 2026 | Chat dan API Developer ditangguhkan sementara untuk perbaikan keamanan setelah laporan pengguna diverifikasi. Berdasarkan pemeriksaan kami, data pengguna tetap aman |
+| 23 Nov 2026 | API Developer tersedia kembali dengan Vaeltrix Coder 1.8 dan Fast 1.8, format key `sk-vx-`, Base URL baru, serta Panduan migrasi |
+| 18 Nov 2026 | Mode Agen di paket gratis, respons lebih natural dalam Bahasa Indonesia dan Inggris, Chat kembali normal |
+| 7 Nov 2026 | Bagian Bahasa Indonesia, Harga, dan Batasan. Halaman Jurnal, Kartu Model, Karier, Transparansi, dan Mulai Cepat |
+| 1 Nov 2026 | Ketentuan Pengguna Individu, Kebijakan Penggunaan, dan Syarat Penggunaan. Kebijakan Privasi mencakup suara dan Memori. Komunitas Discord dibuka |
+| 17 Okt 2026 | Suara (dikte dan jawaban dibacakan), Memori, dan halaman Kemampuan |
+| 13 Okt 2026 | Proyek dan Perpustakaan. Paket gratis 100 kredit harian dan 20 pesan per 5 jam |
+| 9 Okt 2026 | Halaman Harga, Tentang, Dokumentasi API, Status, Keamanan, dan Catatan Rilis. Spesifikasi OpenAPI dan kontak resmi lewat email |
+| 6 Okt 2026 | Kunci API baru disimpan dalam bentuk hash |
+| 4 Okt 2026 | Pencarian web real-time di sisi server, dengan aturan kejujuran yang diterapkan di server, termasuk untuk API publik |
+| 30 Sep 2026 | Perbaikan proses berpikir model, pratinjau kode, penghitungan kredit, batas laju, dan pesan kesalahan |
+| 7 Agu 2026 | **Rilis publik pertama VaeltrixAI** |
 
 ---
 
@@ -363,18 +341,58 @@ Riwayat lengkap ada di [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/
 
 | Tahap                        | Status                  | Keterangan                                                   |
 |-----------------------------|-------------------------|--------------------------------------------------------------|
-| VaeltrixAI (Aplikasi Chat)  | Aktif                   | Terus disempurnakan, kondisi terkini di halaman Status       |
-| API Developer               | Dalam Penyempurnaan     | Stabilitas, format chat completions, dan dokumentasi         |
-| Suara & Memori              | Tersedia                | Keandalan terus ditingkatkan                                 |
-| Web Search & Web Fetch      | Tersedia                | Stabilitas terus ditingkatkan                                |
-| VaeltrixAI Agent            | Sedang Dibangun         | Fondasi dikerjakan dengan proses ekstra                      |
+| VaeltrixAI (Aplikasi Chat)  | Ditangguhkan Sementara  | Perbaikan keamanan, kondisi terbaru di halaman Status        |
+| API Developer               | Ditangguhkan Sementara  | Key `sk-vx-` dan Base URL baru tetap berlaku                 |
+| Frontend Modern             | Selesai                 | Next.js + React + TypeScript + Tailwind                      |
+| Authentication              | Selesai                 | Google, Email, dan mode tamu                                 |
+| Database                    | Selesai                 | Firebase                                                     |
+| Suara & Memori              | Tersedia                | Dikte, jawaban dibacakan, Memori yang bisa dikendalikan      |
+| Mode Agen                   | Dalam Penyempurnaan     | Tersedia di paket gratis, infrastruktur terus disempurnakan  |
 | Visualisasi Sebaris         | Beta                    | Tersedia dalam versi uji                                     |
-| Kualitas Bahasa Indonesia   | Terus Diperbaiki        | Konteks lokal, istilah, dan gaya komunikasi                  |
-| Paket Berbayar              | Belum Tersedia          | Daftar tunggu lewat email                                    |
+| Kualitas Bahasa Indonesia   | Sedang Berjalan         | Istilah spesifik, dialek, dan konteks lokal                  |
+| Paket Berbayar              | Belum Tersedia          | Paket gratis mencakup fitur-fitur utama                      |
 | Safety & Alignment          | Prioritas Tinggi        | Constitutional AI + UUD AI                                   |
 
 Kami tidak menjanjikan keajaiban dalam semalam.  
 Kami menjanjikan **konsistensi**.
+
+---
+
+## Batasan yang Kami Akui
+
+Produk AI cenderung digambarkan sudah "siap digunakan" di setiap aspek. Kami memilih pendekatan yang berbeda.
+
+**Yang masih terbatas**
+
+- **Ketergantungan pada penyedia model.** Kami tidak menjalankan model dasar sendiri. Ketersediaan, latensi, dan perilaku jawaban bergantung pada penyedia pihak ketiga
+- **Kualitas Bahasa Indonesia belum selalu konsisten.** Pada istilah sangat spesifik, dialek, atau konteks lokal yang jarang muncul, jawaban dapat kurang tepat
+- **Pengetahuan terbatas tanpa pencarian.** Tanpa pencarian web, model hanya mengandalkan pengetahuan yang dimilikinya
+- **Suara dan beberapa kemampuan lanjutan** masih dapat mengalami ketidakstabilan
+- **Jawaban AI dapat keliru**, meskipun terdengar meyakinkan. Periksa kembali informasi penting
+
+**Yang sengaja kami tunda**
+
+- Integrasi pihak ketiga yang kompleks sebelum fondasi inti stabil
+- Klaim benchmark publik tanpa metodologi yang dapat kami jelaskan secara terbuka
+- Fitur yang hanya menambah kompleksitas tanpa menyelesaikan masalah nyata pengguna
+
+Uraian lengkap ada di [Batasan Vaeltrix saat ini](https://vaeltrix-ai.vercel.app/blog/posts/2026-11-batasan-vaeltrix/) dan [Kartu Model](https://vaeltrix-ai.vercel.app/model/).
+
+---
+
+## Dokumen & Legal
+
+| Dokumen | Isi |
+|---------|-----|
+| [Kebijakan Privasi](https://vaeltrix-ai.vercel.app/privacy/) | Data yang dikumpulkan, penyedia pihak ketiga, penyimpanan, dan hak Anda sesuai UU PDP |
+| [Ketentuan Layanan](https://vaeltrix-ai.vercel.app/terms/) | Akun, kredit, konten, kunci API, penangguhan, dan hukum yang berlaku |
+| [Ketentuan Pengguna Individu](https://vaeltrix-ai.vercel.app/consumer-terms/) | Akun dan usia, kredit dan paket, fitur layanan, suara dan mikrofon |
+| [Syarat Penggunaan](https://vaeltrix-ai.vercel.app/terms-of-use/) | Penggunaan situs, aplikasi, dan API, ketersediaan, serta batas tanggung jawab |
+| [Kebijakan Penggunaan](https://vaeltrix-ai.vercel.app/usage-policy/) | Yang dilarang, keputusan berisiko tinggi, penggunaan API, dan penegakan |
+| [Transparansi](https://vaeltrix-ai.vercel.app/transparency/) | Prinsip penanganan data, cara melapor isu, dan komitmen privasi |
+| [Keamanan](https://vaeltrix-ai.vercel.app/security/) | API key, pembatasan laju, jejak permintaan, pengujian, dan pelaporan kerentanan |
+
+Semua ketentuan tunduk pada hukum Republik Indonesia.
 
 ---
 
@@ -387,14 +405,16 @@ Pemimpin visi VaeltrixLabs
 
 Didukung oleh tim kecil yang percaya bahwa AI yang bermakna hanya bisa lahir dari niat yang tulus dan kerja yang dalam.
 
-**Karier:** saat ini belum ada posisi terbuka. Jika Anda tertarik dengan arah produk ini, kirim email ke [vaeltrixteam@gmail.com](mailto:vaeltrixteam@gmail.com) dan ceritakan sedikit tentang diri Anda. Kami membaca setiap pesan, meskipun tidak selalu bisa membalas dengan cepat.
+**Karier:** saat ini belum ada posisi terbuka. Jika Anda tertarik dengan arah produk ini, kirim email ke [vaeltrixteam@gmail.com](mailto:vaeltrixteam@gmail.com) dan ceritakan sedikit tentang diri Anda. Kami membaca setiap pesan, meskipun tidak selalu bisa membalas dengan cepat. Info lengkap di [halaman Karier](https://vaeltrix-ai.vercel.app/careers/).
 
 ---
 
 ## Mari Berkenalan
 
 Kami selalu terbuka untuk diskusi, kolaborasi, atau sekadar saling menyapa.  
-Punya saran, atau menemukan bug? Kirim lewat [halaman saran](https://vaeltrix-ai.vercel.app/chat/request-update/) dan sertakan `requestId` bila ada.
+Punya saran atau menemukan masalah? Kirim lewat [halaman saran](https://vaeltrix-ai.vercel.app/chat/request-update/), bergabung di [Discord](https://discord.gg/bFDzUgMyR), atau ikuti perkembangan lewat [Jurnal](https://vaeltrix-ai.vercel.app/blog/) dan [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/).
+
+Ingin melihat konten buatan tim kami? Ikuti kami di [X](https://x.com/vaeltrixai), [YouTube](https://youtube.com/@vaeltrixai), dan [TikTok](https://tiktok.com/@vaeltrixai).
 
 <div align="center">
 
@@ -412,6 +432,10 @@ Punya saran, atau menemukan bug? Kirim lewat [halaman saran](https://vaeltrix-ai
 &nbsp;
 <a href="https://youtube.com/@vaeltrixai" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://tiktok.com/@vaeltrixai" target="_blank">
+  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://instagram.com/vaeltrixai" target="_blank">
@@ -444,19 +468,6 @@ Punya saran, atau menemukan bug? Kirim lewat [halaman saran](https://vaeltrix-ai
 
 ---
 
-## Dokumen & Tautan
-
-| Produk | Perusahaan | Hukum |
-| --- | --- | --- |
-| [Aplikasi](https://vaeltrix-ai.vercel.app/chat/) | [Tentang](https://vaeltrix-ai.vercel.app/about/) | [Kebijakan Privasi](https://vaeltrix-ai.vercel.app/privacy/) |
-| [Harga](https://vaeltrix-ai.vercel.app/pricing/) | [Karier](https://vaeltrix-ai.vercel.app/careers/) | [Ketentuan Layanan](https://vaeltrix-ai.vercel.app/terms/) |
-| [Kartu Model](https://vaeltrix-ai.vercel.app/model/) | [Jurnal](https://vaeltrix-ai.vercel.app/blog/) | [Ketentuan Pengguna Individu](https://vaeltrix-ai.vercel.app/consumer-terms/) |
-| [Dokumentasi API](https://vaeltrix-ai.vercel.app/docs/) | [Keamanan](https://vaeltrix-ai.vercel.app/security/) | [Syarat Penggunaan](https://vaeltrix-ai.vercel.app/terms-of-use/) |
-| [Catatan Rilis](https://vaeltrix-ai.vercel.app/changelog/) | [Transparansi](https://vaeltrix-ai.vercel.app/transparency/) | [Kebijakan Penggunaan](https://vaeltrix-ai.vercel.app/usage-policy/) |
-| [Status](https://vaeltrix-ai.vercel.app/status/) | [Discord](https://discord.gg/bFDzUgMyR) | [Pusat Legal](https://vaeltrix-ai.vercel.app/legal/) |
-
----
-
 <div align="center">
 
 <br>
@@ -480,6 +491,6 @@ semoga itu adalah buah dari perjalanan yang sedang kami tempuh hari ini.
 
 <br><br>
 
-<sub>© 2026 VaeltrixLabs. All rights reserved.</sub>
+<sub>© 2026 VaeltrixLabs. Semua hak dilindungi.</sub>
 
 </div>
